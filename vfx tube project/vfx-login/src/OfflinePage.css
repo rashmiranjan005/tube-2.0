@@ -1,0 +1,120 @@
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #ffe0f0, #c0f0ff);
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    overflow: hidden;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    position: relative;
+}
+
+.wifi-symbol div {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 6px solid #ff4d4d;
+    border-radius: 50%;
+    animation: pulse 1.5s infinite;
+}
+
+.wifi-symbol {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    margin-bottom: 20px;
+}
+
+.wifi1 { width: 100px; height: 100px; top: 0; }
+.wifi2 { width: 70px; height: 70px; top: 15px; animation-delay: 0.3s; }
+.wifi3 { width: 40px; height: 40px; top: 30px; animation-delay: 0.6s; }
+.wifi-dot {
+    width: 12px;
+    height: 12px;
+    background: #ff4d4d;
+    border-radius: 50%;
+    top: 54px;
+}
+
+@keyframes pulse {
+    0% { opacity: 1; transform: translateX(-50%) scale(1); }
+    50% { opacity: 0.3; transform: translateX(-50%) scale(1.1); }
+    100% { opacity: 1; transform: translateX(-50%) scale(1); }
+}
+
+.funny-character {
+    font-size: 60px;
+    animation: popin 4.5s ease-in-out forwards;
+    opacity: 0;
+}
+
+@keyframes popin {
+    0% { transform: scale(0.1); opacity: 0; }
+    60% { transform: scale(1.2); opacity: 1; }
+    100% { transform: scale(1); }
+}
+
+.speech-bubble {
+    position: relative;
+    background: #d8a4a4;
+    border-radius: 10px;
+    padding: 10px 20px;
+    margin-top: 10px;
+    color: #333;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+    font-size: 18px;
+}
+
+.speech-bubble::after {
+    content: '';
+    position: absolute;
+    bottom: 100%;
+    left: 20px;
+    width: 0;
+    height: 0;
+    border: 10px solid transparent;
+    border-bottom-color: #d8a4a4;
+}
+
+.text {
+    font-size: 24px;
+    color: #222;
+    margin-top: 20px;
+}
+
+.vfx-tube {
+    font-size: 32px;
+    font-weight: bold;
+    color: #ff00aa;
+    text-shadow: 2px 2px 10px #ff66cc;
+    animation: glow 2s infinite alternate;
+    margin-top: 10px;
+}
+
+@keyframes glow {
+    0% { text-shadow: 2px 2px 5px #ff66cc; }
+    100% { text-shadow: 2px 2px 20px #ff66cc; }
+}
+
+.star {
+    position: absolute;
+    color: rgb(14, 14, 11);
+    font-size: 20px;
+    animation: float 4s linear infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-600px) rotate(360deg);
+        opacity: 0;
+    }
+} 
